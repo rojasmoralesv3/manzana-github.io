@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Manzana - Venta</title>
+
+  <style>
+    :root{
+      --bg-1: #fffaf9;
+      --accent: #b91c1c;
+      --accent-dark: #7f1d1d;
+      --muted: #6b6b6b;
+      --card: #ffffff;
+      --green: #16a34a;
+    }
+
+    *{box-sizing:border-box}
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg-1), #fff);
+      color: #222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    header{
+      background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+      color: #fff;
+      padding: 48px 20px;
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+
+    header h1{font-size:2.4rem;margin:0 0 6px}
+    header p{margin:0;color:rgba(255,255,255,0.9)}
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      background:transparent;
+      padding:14px 10px;
+      margin-bottom:6px;
+    }
+
+    nav a{
+      color:var(--accent-dark);
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:600;
+    }
+
+    nav a:hover{background:rgba(185,28,28,0.06);color:var(--accent)}
+
+    main{max-width:1100px;margin:18px auto;padding:0 16px}
+
+    section{
+      background:var(--card);
+      padding:22px;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(16,24,40,0.06);
+      margin-bottom:18px;
+    }
+
+    .producto{display:block;text-align:left}
+
+    .producto img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 12px;
+      display:block;
+      margin: 12px 0;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+      align-items: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #f3e4e4;
+    }
+
+    .precio {
+      color: var(--accent);
+      font-size: 26px;
+      font-weight: 700;
+      margin:10px 0;
+    }
+
+    .boton {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 12px;
+      box-shadow: 0 8px 20px rgba(22,163,74,0.12);
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+
+    .boton:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(22,163,74,0.12)}
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .info-card {
+      background: #fff7ed;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .info-card h3 {
+      margin-top: 0;
+      color: #b91c1c;
+    }
+
+    .info-card ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    footer {
+      background: #7f1d1d;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      margin-top: 30px;
+    }
+
+    /* Gallery tweaks */
+    .gallery {margin-top:12px}
+    .gallery img{height:140px}
+
+    @media (min-width:900px){
+      .producto{display:grid;grid-template-columns:360px 1fr;gap:30px;align-items:start}
+      .producto img{margin:0}
+    }
+
+    @media (max-width:520px){
+      header h1{font-size:1.6rem}
+      .gallery img{height:100px}
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>La Manzana</h1>
+    <p>Venta de manzanas frescas y de excelente calidad</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#producto">Producto</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+  <section id="inicio">
+    <h2>Bienvenido</h2>
+    <p>
+      En La Manzana ofrecemos fruta fresca, seleccionada cuidadosamente
+      para que disfrutes de un producto natural, saludable y delicioso.
+    </p>
+  </section>
+
+  <section id="producto" class="producto">
+    <h2>Manzana Roja</h2>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" alt="Manzana roja">
+
+    <p>
+      Manzanas frescas, dulces y crujientes. Ideales para comer solas,
+      preparar postres, jugos o acompañar tus comidas.
+    </p>
+
+    <p class="precio">$35 MXN / kilo</p>
+
+    <a class="boton" href="#contacto">Comprar ahora</a>
+
+    <h3>Galería</h3>
+    <p>Imágenes del huerto, cosecha y empaque.</p>
+    <div class="gallery">
+      <img src="images/1.jpg" alt="Manzanas en cajas 1">
+      <img src="images/2.jpg" alt="Manzanas cerca 2">
+      <img src="images/3.jpg" alt="Árboles de manzana 3">
+      <img src="images/4.jpg" alt="Manzana con gotas 4">
+      <img src="images/5.jpg" alt="Caja de manzanas 5">
+      <img src="images/6.jpg" alt="Manzanas en crate 6">
+    </div>
+
+    <h3 id="empaque">Empaque y tallas</h3>
+    <p>Vendemos por caja de aproximadamente 20 kg.</p>
+    <p>Existen 5 tamaños (medidas) numerados del 1 al 5, siendo la <strong>1</strong> la manzana más grande.</p>
+    <ul>
+      <li>Talla 1: $250 MXN por caja</li>
+      <li>Talla 2: $230 MXN por caja</li>
+      <li>Talla 3: $210 MXN por caja</li>
+      <li>Talla 4: $190 MXN por caja</li>
+      <li>Talla 5: $170 MXN por caja</li>
+    </ul>
+
+    <p><strong>Origen:</strong> Se traen desde Coyomeapan, Puebla y la Sierra Madre al sur de Puebla.</p>
+    <p><strong>Mercados de comercialización:</strong> Oaxaca, Orizaba y Tehuacán.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Teléfono: 55 1234 5678</p>
+    <p>Correo: ventas@lamanzana.com</p>
+    <p>Ubicación: México, con distribución en toda la república.</p>
+    <p>Horario de atención: Lunes a viernes de 9:00 a 18:00 hrs.</p>
+  </section>
+
+  <section>
+    <h2>Sobre la manzana</h2>
+    <p>
+      La manzana es una fruta muy popular por su sabor dulce, su textura crujiente y su alto contenido de fibra.
+      Además, es una excelente opción para una alimentación saludable y equilibrada.
+    </p>
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Características</h3>
+        <ul>
+          <li>Frescura garantizada</li>
+          <li>Variedades rojas, verdes y amarillas</li>
+          <li>Ideal para consumir fresca o cocinar</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h3>¿Cómo se produce?</h3>
+        <ul>
+          <li>Se cultiva en huertos y plantaciones</li>
+          <li>Requiere sol, agua y cuidado constante</li>
+          <li>Se cosecha en su punto óptimo de madurez</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h3>Ubicación</h3>
+        <ul>
+          <li>Provenientes de regiones agrícolas de México</li>
+          <li>Distribución rápida a todo el país</li>
+          <li>Calidad seleccionada para el consumidor</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 La Manzana - Venta de fruta fresca</p>
+  </footer>
+
+</body>
+</html>
